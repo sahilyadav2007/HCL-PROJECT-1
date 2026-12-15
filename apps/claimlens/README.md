@@ -3,7 +3,7 @@
 > **Enterprise AI Warranty Claim Triage & Product Fault Intelligence Platform**  
 > *Resolve warranty claims automatically. Catch product defects before they become recalls.*
 
-[![GitHub Repository](https://img.shields.io/badge/GitHub-singhsaksham3227--svg%2FNIVARA-blue?style=flat-square&logo=github)](https://github.com/singhsaksham3227-svg/NIVARA)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-sahilyadav2007%2FHCL--PROJECT--1-blue?style=flat-square&logo=github)](https://github.com/sahilyadav2007/HCL-PROJECT-1)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18.3-61dafb?style=flat-square&logo=react)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-6.4-646CFF?style=flat-square&logo=vite)](https://vitejs.dev/)
@@ -157,8 +157,8 @@ Corporate finance departments typically lock up millions in conservative warrant
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/singhsaksham3227-svg/NIVARA.git
-   cd NIVARA/apps/claimlens
+   git clone https://github.com/sahilyadav2007/HCL-PROJECT-1.git
+   cd HCL-PROJECT-1/apps/claimlens
    ```
 
 2. **Install Dependencies:**

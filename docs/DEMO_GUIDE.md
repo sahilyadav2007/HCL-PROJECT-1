@@ -1,6 +1,6 @@
 # NIVARA — Project Demonstration Guide
 
-**Repository:** `NIVARA` (`singhsaksham3227-svg/NIVARA`)  
+**Repository:** `HCL-PROJECT-1` (`sahilyadav2007/HCL-PROJECT-1`)  
 **Demo Package Scope:** Existing Warranty Operations Console + Retail Product Returns & Refund Analysis (`analytics/python`, `analytics/sql`, `analytics/powerbi`, and ClaimLens UI)
 
 ---

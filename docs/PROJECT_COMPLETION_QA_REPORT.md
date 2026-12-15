@@ -1,7 +1,7 @@
 # NIVARA — Project Completion & Final Quality Assurance Report
 
 **Date:** 2026-12-14  
-**Repository:** `NIVARA` (`singhsaksham3227-svg/NIVARA`)  
+**Repository:** `HCL-PROJECT-1` (`sahilyadav2007/HCL-PROJECT-1`)  
 **Scope:** Retail Product Returns & Refund Analysis (Python ETL, Oracle SQL Layer, Power BI Model & Theme, Python/Oracle API Bridge, and ClaimLens 6-Tab Integration) + Existing Warranty Operations Regression.
 
 ---

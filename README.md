@@ -3,7 +3,7 @@
 > **Enterprise Warranty Claim Triage, Fault Intelligence & Retail Returns Analytics Platform**  
 > *Automate warranty adjudication, detect manufacturing defect spikes early, and govern post-sale retail return & refund exposure from one unified Light Enterprise console.*
 
-[![GitHub Repository](https://img.shields.io/badge/GitHub-singhsaksham3227--svg%2FNIVARA-233B65?style=flat-square&logo=github)](https://github.com/singhsaksham3227-svg/NIVARA)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-sahilyadav2007%2FHCL--PROJECT--1-233B65?style=flat-square&logo=github)](https://github.com/sahilyadav2007/HCL-PROJECT-1)
 [![React](https://img.shields.io/badge/React-18.3-3769D6?style=flat-square&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3769D6?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.1-646CFF?style=flat-square&logo=vite)](https://vitejs.dev/)
